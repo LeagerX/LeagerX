@@ -2,7 +2,7 @@
 
 # 👋 Hello! Here's Leager.
 
-<a href="https://leager-zju.github.io/">>> My Blog <<</a>
+<a href="https://leagerx.github.io/">>> My Blog <<</a>
 
 </div>
 
@@ -64,12 +64,12 @@
 
 ## 💻Projects
 
-- **CMU15445**(C++) - [数据库系统](https://github.com/Leager-zju/CMU15-445)
-- **MIT6.s081**(C) - [操作系统](https://github.com/Leager-zju/MIT-6.s081)
-- **CS144**(C++) - [计算机网络](https://github.com/Leager-zju/CS144)
-- **MIT6.824**(Go) - [分布式系统](https://github.com/Leager-zju/MIT6.824)
-- **GAMES101**(C++) - [图形渲染](https://github.com/Leager-zju/GAMES101)
-- **ActionRPG**(UE & C++) - [(WIP) 一个第三人称俯视角动作 RPG demo](https://github.com/Leager-zju/ActionRPG)
+- **CMU15445**(C++) - [数据库系统](https://github.com/LeagerX/CMU15-445)
+- **MIT6.s081**(C) - [操作系统](https://github.com/LeagerX/MIT-6.s081)
+- **CS144**(C++) - [计算机网络](https://github.com/LeagerX/CS144)
+- **MIT6.824**(Go) - [分布式系统](https://github.com/LeagerX/MIT6.824)
+- **GAMES101**(C++) - [图形渲染](https://github.com/LeagerX/GAMES101)
+- **ActionRPG**(UE & C++) - (WIP) 一个第三人称俯视角动作 RPG demo
 
 </td></tr>
 
@@ -107,13 +107,13 @@
 <div align="center">
 
 <!-- Used from https://github.com/anuraghazra/github-readme-stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=Leager-zju&rank_icon=github&show_icons=true" alt="Leager-zju" height="150">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Leager-zju&layout=compact" alt="Top Languages" height="150">
+<img src="https://github-readme-stats.vercel.app/api?username=LeagerX&rank_icon=github&show_icons=true" alt="LeagerX" height="150">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeagerX&layout=compact" alt="Top Languages" height="150">
 
 <picture>
-  <source srcset="https://cdn.jsdelivr.net/gh/Leager-zju/Leager-zju/profile-3d-contrib/profile-night-rainbow.svg" media="(prefers-color-scheme: dark)">
-  <source srcset="https://cdn.jsdelivr.net/gh/Leager-zju/Leager-zju/profile-3d-contrib/profile-gitblock.svg" media="(prefers-color-scheme: light)">
-  <img src="https://cdn.jsdelivr.net/gh/Leager-zju/Leager-zju/profile-3d-contrib/profile-night-rainbow.svg">
+  <source srcset="https://cdn.jsdelivr.net/gh/LeagerX/LeagerX/profile-3d-contrib/profile-night-rainbow.svg" media="(prefers-color-scheme: dark)">
+  <source srcset="https://cdn.jsdelivr.net/gh/LeagerX/LeagerX/profile-3d-contrib/profile-gitblock.svg" media="(prefers-color-scheme: light)">
+  <img src="https://cdn.jsdelivr.net/gh/LeagerX/LeagerX/profile-3d-contrib/profile-night-rainbow.svg">
 </picture>
 
 </div>
